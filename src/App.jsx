@@ -148,10 +148,10 @@ export default function App() {
           <div className="author-card">
             <div className="author-avatar">RK</div>
             <div className="author-details">
-              <span className="author-name">Rajam Keertha</span>
-              <a href="mailto:keerthana9100@gmail.com" className="author-email">
+              <span className="author-name">Rajam Keerthana</span>
+              <a href="mailto:rajamkeerthana11@gmail.com" className="author-email">
                 <IconMail />
-                keerthana9100@gmail.com
+                rajamkeerthana11@gmail.com
               </a>
             </div>
           </div>
